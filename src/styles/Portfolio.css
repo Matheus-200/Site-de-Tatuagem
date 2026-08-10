@@ -1,0 +1,127 @@
+/* ============================================================
+   Portfolio.css
+   ============================================================ */
+
+#portfolio {
+  background: var(--cinza-esc);
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+/* --- Foto --- */
+.portfolio-foto {
+  position: relative;
+}
+
+.portfolio-foto img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--borda);
+  filter: grayscale(20%);
+  transition: filter 0.4s;
+}
+
+.portfolio-foto img:hover {
+  filter: grayscale(0%);
+}
+
+.portfolio-foto::before {
+  content: '';
+  position: absolute;
+  top: -12px;
+  left: -12px;
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--roxo-claro);
+  border-radius: 4px;
+  z-index: -1;
+}
+
+.foto-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: var(--cinza-med);
+  border: 2px dashed var(--borda);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: var(--cinza-texto);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* --- Bio --- */
+.portfolio-bio h3 {
+  font-family: var(--font-titulo);
+  font-size: 1.6rem;
+  color: var(--dourado);
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.portfolio-bio p {
+  color: var(--cinza-texto);
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+/* --- Tags de especialidade --- */
+.portfolio-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.tag {
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--borda);
+  color: var(--dourado);
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+
+/* --- Estatísticas --- */
+.portfolio-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-num {
+  font-family: var(--font-titulo);
+  font-size: 2rem;
+  color: var(--dourado);
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: var(--cinza-texto);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* --- Responsivo --- */
+@media (max-width: 768px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}

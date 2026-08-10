@@ -1,0 +1,90 @@
+/* ============================================================
+   Hero.css
+   ============================================================ */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding-top: 70px;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  /* Adicione sua foto: public/fotos/hero-bg.jpg */
+  background: url('/fotos/estilos/novaLogo.jpg') center / cover no-repeat;
+  filter: brightness(0.3);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(45, 27, 78, 0.6) 0%,
+    rgba(10, 10, 10, 0.8) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 2rem;
+  animation: fadeUp 1s ease both;
+}
+
+.hero-badge {
+  display: inline-block;
+  border: 1px solid var(--dourado);
+  color: var(--dourado);
+  font-size: 0.7rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  padding: 0.35rem 1.2rem;
+  margin-bottom: 1.5rem;
+  border-radius: 2px;
+}
+
+.hero-title {
+  font-family: var(--font-titulo);
+  font-size: clamp(3rem, 10vw, 7rem);
+  line-height: 1;
+  color: var(--branco);
+  letter-spacing: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.hero-title span {
+  color: var(--dourado);
+}
+
+.hero-sub {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  color: var(--cinza-texto);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 2.5rem;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

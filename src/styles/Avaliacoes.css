@@ -1,0 +1,51 @@
+/* ============================================================
+   Avaliacoes.css
+   ============================================================ */
+
+#avaliacoes {
+  background: var(--preto);
+}
+
+.avaliacoes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.avaliacao-card {
+  background: var(--cinza-card);
+  border: 1px solid var(--borda);
+  border-radius: 4px;
+  padding: 1.5rem;
+  transition: border-color 0.3s;
+}
+
+.avaliacao-card:hover {
+  border-color: var(--dourado);
+}
+
+.estrelas {
+  color: var(--dourado);
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.avaliacao-texto {
+  font-size: 0.9rem;
+  color: var(--cinza-texto);
+  font-style: italic;
+  margin-bottom: 1rem;
+  line-height: 1.8;
+}
+
+.avaliacao-autor {
+  font-size: 0.85rem;
+  color: var(--branco);
+  font-weight: 600;
+}
+
+.avaliacao-detalhe {
+  font-size: 0.75rem;
+  color: var(--cinza-texto);
+  margin-top: 0.2rem;
+}

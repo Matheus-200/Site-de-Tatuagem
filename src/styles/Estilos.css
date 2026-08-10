@@ -1,0 +1,89 @@
+/* ============================================================
+   Estilos.css
+   ============================================================ */
+
+#estilos {
+  background: var(--cinza-esc);
+}
+
+.estilos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* --- Card de estilo --- */
+.estilo-card {
+  background: var(--cinza-card);
+  border: 1px solid var(--borda);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.estilo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 50px rgba(201, 168, 76, 0.12);
+  border-color: var(--dourado);
+}
+
+/* --- Foto de referência do estilo --- */
+.estilo-ref-wrap {
+  overflow: hidden;
+}
+
+.estilo-ref-wrap img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.estilo-card:hover .estilo-ref-wrap img {
+  transform: scale(1.04);
+}
+
+.estilo-ref-placeholder {
+  width: 100%;
+  height: 200px;
+  background: var(--cinza-med);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cinza-texto);
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* --- Conteúdo do card --- */
+.estilo-body {
+  padding: 1.25rem;
+}
+
+.estilo-nome {
+  font-family: var(--font-titulo);
+  font-size: 1.1rem;
+  color: var(--dourado);
+  margin-bottom: 0.75rem;
+  letter-spacing: 2px;
+}
+
+.estilo-info {
+  margin-bottom: 0.75rem;
+}
+
+.estilo-info-label {
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--dourado);
+  margin-bottom: 0.2rem;
+  opacity: 0.8;
+}
+
+.estilo-info p {
+  font-size: 0.85rem;
+  color: var(--cinza-texto);
+}

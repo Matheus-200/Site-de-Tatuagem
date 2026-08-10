@@ -1,0 +1,156 @@
+/* ============================================================
+   Contato.css
+   ============================================================ */
+
+#contato {
+  background: var(--cinza-esc);
+}
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* --- Info lateral --- */
+.contato-info h3 {
+  font-family: var(--font-titulo);
+  font-size: 1.4rem;
+  color: var(--dourado);
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.contato-info p {
+  color: var(--cinza-texto);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+/* --- Botão WhatsApp --- */
+.contato-whats-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #25d366;
+  color: #fff;
+  padding: 0.8rem 1.8rem;
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-bottom: 2rem;
+  cursor: pointer;
+    border-radius: 50px;
+}
+
+.contato-whats-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3);
+
+}
+
+/* --- Formulário --- */
+.form-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--dourado);
+  opacity: 0.85;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: var(--cinza-card);
+  border: 1px solid var(--borda);
+  border-radius: 2px;
+  padding: 0.7rem 1rem;
+  color: var(--branco);
+  font-family: var(--font-corpo);
+  font-size: 0.9rem;
+  transition: border-color 0.2s;
+  outline: none;
+  width: 100%;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--dourado);
+}
+
+.form-group select option {
+  background: var(--cinza-card);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+/* --- Upload --- */
+.form-upload {
+  border: 1px dashed var(--borda);
+  border-radius: 2px;
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.form-upload:hover {
+  border-color: var(--dourado);
+  background: rgba(201, 168, 76, 0.03);
+}
+
+.form-upload input[type='file'] {
+  display: none;
+}
+
+.upload-text {
+  font-size: 0.85rem;
+  color: var(--cinza-texto);
+  margin-top: 0.5rem;
+}
+
+.upload-text strong {
+  color: var(--dourado);
+}
+
+/* --- Botão submit --- */
+.form-submit {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+}
+
+/* --- Responsivo --- */
+@media (max-width: 768px) {
+  .contato-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
